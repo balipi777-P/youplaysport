@@ -1,0 +1,5 @@
+/manifest.json
+  Cache-Control: no-cache, must-revalidate
+/api/health
+  Cache-Control: no-store
+  Content-Type: application/json
